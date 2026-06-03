@@ -1,0 +1,10 @@
+*.tmp
+*.autosave
+*.backup
+
+*.cache/
+*.gdevelop-cache/build
+.DS_Store
+Thumbs.db
+
+gdevelop-settings.yaml
